@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.16](https://github.com/eljoe182/mother-object-pkg/compare/v1.1.15...v1.1.16) (2026-12-10)
+
+
+### 📝 Documentation
+
+* add repository contributor guide
+
+
 ## [1.1.15](https://github.com/eljoe182/mother-object-pkg/compare/v1.1.14...v1.1.15) (2026-12-10)
 
 
