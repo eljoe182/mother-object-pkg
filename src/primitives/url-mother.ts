@@ -1,6 +1,6 @@
 import { Mother } from '../mother';
 
-interface Options {
+interface UrlMotherOptions {
   protocol: string;
   domain: string;
   domain_prefix: string;
@@ -9,7 +9,7 @@ interface Options {
 }
 
 export const UrlMother = {
-  random(opts?: Partial<Options>): string {
+  random(opts?: Partial<UrlMotherOptions>): string {
     return Mother.create().url(opts);
   },
 };

@@ -1,6 +1,6 @@
 import { Mother } from '../mother';
 
-interface Options {
+interface StringMotherOptions {
   length: number;
   casing: 'upper' | 'lower';
   alpha: boolean;
@@ -9,7 +9,7 @@ interface Options {
 }
 
 export const StringMother = {
-  random(opts?: Partial<Options>): string {
+  random(opts?: Partial<StringMotherOptions>): string {
     return Mother.create().string(opts);
   },
 };
